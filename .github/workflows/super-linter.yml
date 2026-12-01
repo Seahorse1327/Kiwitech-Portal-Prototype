@@ -4,7 +4,7 @@
 # You can adjust the behavior by modifying this file.
 # For more information, see:
 # https://github.com/github/super-linter
-nme: Lint Code Base
+name: Lint Code Base
 
 on:
   push:
