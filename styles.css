@@ -54,6 +54,14 @@ h3 {
     grid-column: 1 / 4;
 }
 
+h4 {
+    text-align: center;
+}
+
+main a {
+    color: var(--kiwi-dark);
+}
+
 ul {
     grid-column: 1 / 4;
     display: grid;
@@ -76,6 +84,7 @@ li:hover {
     color: var(--kiwi-sage);
     background-color: var(--kiwi-dark);
     transform: translateY(-5px);
+    box-shadow: 2px 3px var(--kiwi-sage);
 }
 
 
