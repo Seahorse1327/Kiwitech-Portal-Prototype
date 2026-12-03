@@ -4,7 +4,7 @@
     --kiwi-green: #61ab5a;
     --kiwi-cream: #f2ecae;
     --kiwi-dark: #563429;
-    --white: #ffffff;
+    --white: #fff;
 }
 
 * {
@@ -13,7 +13,7 @@
 }
 
 body {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
     color: var(--kiwi-dark);
     background-color: var(--white);
 }
